@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+Здесь находится вся документация по проекту
